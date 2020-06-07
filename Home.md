@@ -8,15 +8,15 @@
 3. 랭킹시스템 추가 
 
 ### 배경음악 삽입 및 BGM ON/OFF
--재생할 wav 파일을 실행 경로의 BGM 폴더 아래에 위치
--ControlPanel.java에 JButton 2개를 추가
--On 버튼 클릭 시 배경음악을 재생하기 위해서 addActionListener 이벤트를 등록
--System.getProperty("user.dir") 를 사용하여 BGM파일을 현재 실행 경로로 가져옴
--AudioInputStream을 사용하고 해당 wav 파일을 읽어와서 audio 변수에 저장
--Clip 변수를 static으로 선언
--음악이 무한 재생 할 수 있도록 clip.loop(Clip.LOOP_CONTINUOUSLY) 설정
--clip.start(), clip.stop()명령어를 통하여 해당음악이 동작
--tetris.requestFocus() 로 테트리스 클래스에 포커스를 유지
+- 재생할 wav 파일을 실행 경로의 BGM 폴더 아래에 위치
+- ControlPanel.java에 JButton 2개를 추가
+- On 버튼 클릭 시 배경음악을 재생하기 위해서 addActionListener 이벤트를 등록
+- System.getProperty("user.dir") 를 사용하여 BGM파일을 현재 실행 경로로 가져옴
+- AudioInputStream을 사용하고 해당 wav 파일을 읽어와서 audio 변수에 저장
+- Clip 변수를 static으로 선언
+- 음악이 무한 재생 할 수 있도록 clip.loop(Clip.LOOP_CONTINUOUSLY) 설정
+- clip.start(), clip.stop()명령어를 통하여 해당음악이 동작
+- tetris.requestFocus() 로 테트리스 클래스에 포커스를 유지
 
 ### Start/Reset 버튼추가
 -ControlPanel.java에 JButton gameStart = new JButton("START"); JButton gameReset = new JButton("RESET"); 버튼추가
